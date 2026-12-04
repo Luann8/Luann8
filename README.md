@@ -91,9 +91,6 @@ Mentalidade:
 
 <h2> $ contact --init</h2>
 
-<p align="center">
-  <img width="400" src="https://64.media.tumblr.com/1978bd044fa5fbe3b80b6f0d4c909f43/tumblr_nnuu9vyvFh1tdi44eo1_500.gif" />
-</p>
 
 <p align="center">
   <a href="https://luann8.github.io/Luann-portifolio/">
