@@ -8,7 +8,6 @@
   <img src="https://img.shields.io/badge/MODE-TERMINAL-000000?style=for-the-badge&logo=gnubash&logoColor=04fbcb" alt="Terminal" />
   <img src="https://img.shields.io/badge/OMARCHY-ARCHY-000000?style=for-the-badge&logo=omarchy&logoColor=04fbcb" />
 </div>
-****<img width="896" height="1190" alt="image" src="https://github.com/user-attachments/assets/dbb1117e-7e45-45be-a2ce-9984c921b4e0" />
 
 
 <br>
@@ -85,9 +84,8 @@ Mentalidade:
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Luann8&theme=black-ice&hide_border=true&background=000000&ring=04fbcb&fire=04fbcb&currStreakNum=04fbcb&sideNums=04fbcb&mode=weekly" />
   
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luann8&theme=react-dark&bg_color=000000&color=04fbcb&line=04fbcb&point=ffffff&hide_border=true" />
-</p>
+****<img width="896" height="1190" alt="image" src="https://github.com/user-attachments/assets/dbb1117e-7e45-45be-a2ce-9984c921b4e0" />
+
 
 <br>
 
