@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/MODE-TERMINAL-000000?style=for-the-badge&logo=gnubash&logoColor=04fbcb" alt="Terminal" />
   <img src="https://img.shields.io/badge/OMARCHY-ARCHY-000000?style=for-the-badge&logo=omarchy&logoColor=04fbcb" />
 </div>
+****<img width="896" height="1190" alt="image" src="https://github.com/user-attachments/assets/dbb1117e-7e45-45be-a2ce-9984c921b4e0" />
 
 
 <br>
@@ -116,5 +117,4 @@ Mentalidade:
 <p align="center">
   <img src="https://img.shields.io/badge/echo%20%22stay%20curious%22-000000?style=flat-square&logo=gnubash&logoColor=04fbcb"/>
 </p>
-****<img width="896" height="1190" alt="image" src="https://github.com/user-attachments/assets/dbb1117e-7e45-45be-a2ce-9984c921b4e0" />
 
