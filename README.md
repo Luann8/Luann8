@@ -84,7 +84,7 @@ Mentalidade:
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Luann8&theme=black-ice&hide_border=true&background=000000&ring=04fbcb&fire=04fbcb&currStreakNum=04fbcb&sideNums=04fbcb&mode=weekly" />
   
-****<img width="896" height="1190" alt="image" src="https://github.com/user-attachments/assets/dbb1117e-7e45-45be-a2ce-9984c921b4e0" />
+<img width="896" height="850" alt="image" src="https://github.com/user-attachments/assets/2cc043c0-e8a8-47b6-9692-a4b12ac0e480" />
 
 
 <br>
