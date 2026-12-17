@@ -69,9 +69,7 @@ Arma      : Terminal no Arch Linux
 </p>
 
 <br><br>
- 
-<img src="https://raw.githubusercontent.com/Luann8/Luann8/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Cobrinha comendo o gráfico de contribuições" />
- 
+  
 </div>
  
 ## 🕹️ Selecione a fase
