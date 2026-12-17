@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=900&color=00F0FF&center=true&vCenter=true&width=700&height=60&lines=Software+Engineer;Think+Like+a+Hacker;Press+START+to+continue..." alt="Think Like a Hacker." />
 
+<div>
+
 <img src="https://img.shields.io/badge/STATUS-ONLINE-39ff14?style=for-the-badge&logo=matrix&logoColor=39ff14&labelColor=0d0221" alt="Status online" />
 <img src="https://img.shields.io/badge/MODE-TERMINAL-00f0ff?style=for-the-badge&logo=gnubash&logoColor=00f0ff&labelColor=0d0221" alt="Modo terminal" />
 <img src="https://img.shields.io/badge/OMARCHY-ARCH-ff2a6d?style=for-the-badge&logo=archlinux&logoColor=ff2a6d&labelColor=0d0221" alt="Omarchy Arch" />
