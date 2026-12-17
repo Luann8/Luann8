@@ -1,114 +1,84 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:001f3f&height=180&section=header&text=Luann%20Pereira%20Mendes&fontColor=00ffcc&fontSize=50&animation=fadeIn" />
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=04fbcb&center=true&vCenter=true&width=700&lines=Software+Engineer;Think+Like+a+Hacker" />
-</p>
-
 <div align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-000000?style=for-the-badge&logo=matrix&logoColor=04fbcb" alt="Status" />
-  <img src="https://img.shields.io/badge/MODE-TERMINAL-000000?style=for-the-badge&logo=gnubash&logoColor=04fbcb" alt="Terminal" />
-  <img src="https://img.shields.io/badge/OMARCHY-ARCHY-000000?style=for-the-badge&logo=omarchy&logoColor=04fbcb" />
+ 
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:541388,100:ff2a6d&height=230&section=header&text=LUANN%20PEREIRA%20MENDES&fontColor=00f0ff&fontSize=44&animation=twinkling&stroke=ff2a6d&strokeWidth=1&desc=PLAYER%201%20READY&descSize=18&descAlignY=72" width="100%" alt="Luann Pereira Mendes, Player 1 ready" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=900&color=00F0FF&center=true&vCenter=true&width=700&height=60&lines=Software+Engineer;Think+Like+a+Hacker;Press+START+to+continue..." alt="Software Engineer. Think Like a Hacker." />
+ 
+<img src="https://img.shields.io/badge/STATUS-ONLINE-39ff14?style=for-the-badge&logo=matrix&logoColor=39ff14&labelColor=0d0221" alt="Status online" />
+<img src="https://img.shields.io/badge/MODE-TERMINAL-00f0ff?style=for-the-badge&logo=gnubash&logoColor=00f0ff&labelColor=0d0221" alt="Modo terminal" />
+<img src="https://img.shields.io/badge/OMARCHY-ARCH-ff2a6d?style=for-the-badge&logo=archlinux&logoColor=ff2a6d&labelColor=0d0221" alt="Omarchy Arch" />
+ 
 </div>
-
-
-<br>
-<h2>$ fastfetch</h2>
-
-<pre>
-  
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿ User      : Luann Pereira Mendes
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿ Role      : Software Engineer 
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿ Location  : Rio de Janeiro, BR
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠋⠁⠈⠙⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿ 
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠁⢀⣀⣠⣄⣀⡀⠈⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿ Focus     : Test
-⣿⣿⣿⣿⣿⣿⠿⠛⠁⠀⣠⣾⣿⣿⣿⣿⣿⣿⣷⣄⠀⠈⠛⠿⣿⣿⣿⣿⣿⣿           : Systems
-⣿⣿⣿⠿⠋⠁⠀⠀⠀⢀⣀⣀⣀⣉⡉⠙⠛⠿⣿⣿⡆⠀⠀⠀⠈⠙⠿⣿⣿⣿           : Automation
-⣿⣏⡁⠀⠀⠀⠀⠀⠀⢾⣿⣿⣿⣿⣿⣿⣷⣦⣌⠙⠷⠀⠀⠀⠀⠀⠀⢈⣹⣿ 
-⣿⣿⣿⣶⣄⡀⠀⠀⠀⠸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠆⠀⠀⠀⢀⣠⣶⣿⣿⣿ Stack     : TypeScript, Python, Dart
-⣿⣿⣿⣿⣿⣿⣶⣤⡀⠀⠙⢿⣿⣿⣿⣿⣿⣿⡿⠋⠀⢀⣤⣶⣿⣿⣿⣿⣿⣿           : Node.js, React, Flutter
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⡀⠈⠉⠙⠋⠉⠁⢀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿           : Docker, Kubernetes, Linux
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣄⡀⢀⣠⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿ Interests : Open Source
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿           : DevOps
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿           : AI Engineering
-                              
-</pre>
-
-<h2>$ cat sobre.md</h2>
-
-<p>
-Engenheiro de software focado em construir sistemas eficientes, automatizados e confiáveis.
-Abordagem baseada em <b>entender o core</b>: quebrar, testar e reconstruir com performance.
-</p>
-
-<p>
-Mentalidade:
-<strong>"Se precisar de mais tempo, nós providenciaremos"</strong>
-</p>
-
-<ul>
-  <li>⚙️ <b>Backend & System Design:</b> Arquiteturas escaláveis e robustas.</li>
-  <li>🧩 <b>Automation:</b> Scripts e pipelines que economizam tempo.</li>
-  <li>🔍 <b>Deep Debugging:</b> Tracking de bugs até o nível da syscall.</li>
-  <li>💻 <b>Power User:</b> Terminal-centric workflow no Arch Linux.</li>
-</ul>
-
-<br>
-
-<h2>$ tech_stack --list</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=04fbcb"/>
-
-
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=04fbcb"/>
-
-
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=04fbcb"/>
-  <img src="https://img.shields.io/badge/Cypress-000000?style=for-the-badge&logo=cypress&logoColor=04fbcb"/>
-</p>
-<br>
-
-<h2>$ activity --github</h2>
-
-
-<p align="center">
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Luann8&theme=black-ice&hide_border=true&background=000000&ring=04fbcb&fire=04fbcb&currStreakNum=04fbcb&sideNums=04fbcb&mode=weekly" />
-  
-<img width="896" height="850" alt="image" src="https://github.com/user-attachments/assets/2cc043c0-e8a8-47b6-9692-a4b12ac0e480" />
-
-
-<br>
-
-<h2> $ contact --init</h2>
-
-
-<p align="center">
-  <a href="https://luann8.github.io/Luann-portifolio/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=firefox&logoColor=04fbcb"/>
-  </a>
-  <a href="https://luann8.github.io/LinkTree/">
-    <img src="https://img.shields.io/badge/LINKS-000000?style=for-the-badge&logo=chainlink&logoColor=04fbcb"/>
-  </a>
-</p>
-
-<br>
-
-
-<p align="center">
-  <img src="https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/echo%20%22stay%20curious%22-000000?style=flat-square&logo=gnubash&logoColor=04fbcb"/>
-</p>
-
+ 
+## 🎮 Ficha do personagem
+ 
+```yaml
+Player    : Luann Pereira Mendes
+Classe    : Software Engineer
+Servidor  : Rio de Janeiro, BR
+Foco      : [Test, Systems, Automation]
+Guilda    : [Open Source, DevOps, AI Engineering]
+Arma      : Terminal no Arch Linux
+```
+ 
+> **Lore:** engenheiro de software focado em construir sistemas eficientes, automatizados e confiáveis. A estratégia é **entender o core**: quebrar, testar e reconstruir com performance.
+ 
+<div align="center">
+ 
+### *“Se precisar de mais tempo, nós providenciaremos.”*
+ 
+</div>
+ 
+## ⚔️ Habilidades
+ 
+| Habilidade | Efeito |
+| :-- | :-- |
+| ⚙️ **Backend & System Design** | Constrói arquiteturas escaláveis e robustas |
+| 🧩 **Automation** | Invoca scripts e pipelines que economizam tempo |
+| 🔍 **Deep Debugging** | Rastreia bugs até o nível da syscall |
+| 💻 **Power User** | Domina um workflow centrado no terminal |
+ 
+## 🎒 Inventário
+ 
+<div align="center">
+ 
+**Linguagens**
+ 
+<img src="https://skillicons.dev/icons?i=ts,js,py,dart&theme=dark" alt="TypeScript, JavaScript, Python, Dart" />
+ 
+**Frameworks**
+ 
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,flutter&theme=dark" alt="Node.js, React, Next.js, Flutter" />
+ 
+**Ferramentas**
+ 
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,postman,cypress&theme=dark" alt="Docker, Kubernetes, Linux, Git, Postman, Cypress" />
+ 
+</div>
+ 
+## 🏆 Placar
+ 
+<div align="center">
+ 
+<img src="https://streak-stats.demolab.com/?user=Luann8&hide_border=true&mode=weekly&background=0d0221&ring=ff2a6d&fire=f9f002&currStreakNum=00f0ff&currStreakLabel=ff2a6d&sideNums=00f0ff&sideLabels=ffffff&dates=8a7fb5" alt="Sequência de contribuições no GitHub" />
+ 
+<br><br>
+ 
+<img width="896" alt="Atividade no GitHub" src="https://github.com/user-attachments/assets/2cc043c0-e8a8-47b6-9692-a4b12ac0e480" />
+ 
+<br><br>
+ 
+<img src="https://raw.githubusercontent.com/Luann8/Luann8/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Cobrinha comendo o gráfico de contribuições" />
+ 
+</div>
+ 
+## 🕹️ Selecione a fase
+ 
+<div align="center">
+ 
+<a href="https://luann8.github.io/Luann-portifolio/"><img src="https://img.shields.io/badge/▶_FASE_1-PORTFOLIO-ff2a6d?style=for-the-badge&labelColor=0d0221" alt="Portfolio" /></a>
+<a href="https://luann8.github.io/LinkTree/"><img src="https://img.shields.io/badge/▶_FASE_2-LINKS-00f0ff?style=for-the-badge&labelColor=0d0221" alt="Links" /></a>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2a6d,50:541388,100:0d0221&height=120&section=footer&text=GG%20-%20stay%20curious&fontColor=00f0ff&fontSize=24&fontAlignY=70" width="100%" alt="GG, stay curious" />
+ 
+</div>
