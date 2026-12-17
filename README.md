@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:541388,100:ff2a6d&height=230&section=header&text=LUANN%20PEREIRA%20MENDES&fontColor=00f0ff&fontSize=44&animation=twinkling&stroke=ff2a6d&strokeWidth=1&desc=PLAYER%201%20READY&descSize=18&descAlignY=72" width="100%" alt="Luann Pereira Mendes, Player 1 ready" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:541388,100:ff2a6d&height=230&section=header&text=LUANN%20PEREIRA%20MENDES&fontColor=00f0ff&fontSize=44&animation=twinkling&stroke=ff2a6d&strokeWidth=1&desc=PLAYER%201%20READY&descSize=18&descAlignY=72" width="100%" alt="Luann Pereira Mendes, Software Engineer." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=900&color=00F0FF&center=true&vCenter=true&width=700&height=60&lines=Software+Engineer;Think+Like+a+Hacker;Press+START+to+continue..." alt="Software Engineer. Think Like a Hacker." />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=900&color=00F0FF&center=true&vCenter=true&width=700&height=60&lines=Software+Engineer;Think+Like+a+Hacker;Press+START+to+continue..." alt="Think Like a Hacker." />
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-39ff14?style=for-the-badge&logo=matrix&logoColor=39ff14&labelColor=0d0221" alt="Status online" />
 <img src="https://img.shields.io/badge/MODE-TERMINAL-00f0ff?style=for-the-badge&logo=gnubash&logoColor=00f0ff&labelColor=0d0221" alt="Modo terminal" />
