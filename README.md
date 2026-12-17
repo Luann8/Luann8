@@ -68,7 +68,10 @@ Arma      : Terminal no Arch Linux
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/Luann8/Luann8/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Cobrinha comendo o gráfico de contribuições" />
+
+<p align="center">
+  <img src="https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg" />
+</p>
 
 </div>
 
