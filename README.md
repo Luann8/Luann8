@@ -87,9 +87,7 @@ Acredito em autonomia tecnológica, privacidade, software livre e no conheciment
 
 \<div align="center">
 
-\<a href="[https://luann8.github.io/Luann-portifolio/](https://luann8.github.io/Luann-portifolio/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-EXPLORE-ff2a6d?style=for-the-badge&labelColor=0d0221](https://img.shields.io/badge/PORTFOLIO-EXPLORE-ff2a6d?style=for-the-badge\&labelColor=0d0221)" alt="Portfolio" />
-\</a>
+\<a href="[https://luann8.github.io/Luann-portifolio/](https://luann8.github.io/Luann-portifolio/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-EXPLORE-ff2a6d?style=for-the-badge&labelColor=0d0221](https://img.shields.io/badge/PORTFOLIO-EXPLORE-ff2a6d?style=for-the-badge\&labelColor=0d0221)" alt="Portfolio" /> \</a>
 
 \<a href="[https://luann8.github.io/LinkTree/](https://luann8.github.io/LinkTree/)"> \<img src="[https://img.shields.io/badge/CONTACT-CONNECTIONS-00f0ff?style=for-the-badge&labelColor=0d0221](https://img.shields.io/badge/CONTACT-CONNECTIONS-00f0ff?style=for-the-badge\&labelColor=0d0221)" alt="Contact and links" /> \</a>
 
